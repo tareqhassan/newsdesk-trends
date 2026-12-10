@@ -2,10 +2,10 @@
   "geo": "BD",
   "hours": 168,
   "source_url": "https://trends.google.com/trending?geo=BD&hours=168",
-  "last_attempt_at": "2026-12-09T18:38:52Z",
+  "last_attempt_at": "2026-12-10T20:30:25Z",
   "status": "ok",
-  "fetched_at": "2026-12-09T18:38:52Z",
-  "row_count": 778,
+  "fetched_at": "2026-12-10T20:30:25Z",
+  "row_count": 795,
   "columns": [
     "Trends",
     "Search volume",
