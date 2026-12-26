@@ -2,10 +2,10 @@
   "geo": "US",
   "hours": 168,
   "source_url": "https://trends.google.com/trending?geo=US&hours=168",
-  "last_attempt_at": "2026-12-25T11:54:04Z",
+  "last_attempt_at": "2026-12-26T11:24:56Z",
   "status": "ok",
-  "fetched_at": "2026-12-25T11:54:04Z",
-  "row_count": 2822,
+  "fetched_at": "2026-12-26T11:24:56Z",
+  "row_count": 2846,
   "columns": [
     "Trends",
     "Search volume",
